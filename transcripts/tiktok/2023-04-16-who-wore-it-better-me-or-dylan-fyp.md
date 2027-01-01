@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7222737865787165953"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Yeah, this one was too small. I'm going to stick with the green in this.
+[00:00:00] {McEntee?} Yeah, this one was too small. I'm going to stick with the green in this.

@@ -7,6 +7,7 @@
 # WORDS is an extended regular expression, matched as whole words in any case: 'housing|rent|mortgages?'
 # Without --lines it counts the matches in each video. With --lines it prints them, up to 50 at a time.
 # Without WORDS it lists the videos the flags allow.
+# A line can name its speaker, like {McEntee}. With a question mark, {McEntee?}, the name is a guess. Names are never searched.
 # --full lists them with their length in words and pages. With --page it prints that page of their full text.
 
 fail() { echo "ERROR: $1"; exit 1; }
@@ -64,7 +65,9 @@ if [ -n "$full" ]; then
             size += length($0) + 1
             if (want) { if (pages == want) print; next }
             f = substr($0, 1, index($0, ":") - 1); if (!(f in count)) { order[++videos] = f }
-            count[f] += NF - 1; words += NF - 1
+            n = NF - 1
+            if (match($0, /\] \{[^}]*\} /)) n -= split(substr($0, RSTART + 2, RLENGTH - 3), part, " ")  # not the name
+            count[f] += n; words += n
         }
         END {
             if (want) { print (want > pages ? "NO SUCH PAGE: there are " pages : "PAGE: " want " of " pages); exit }
@@ -80,6 +83,11 @@ fi
 
 echo x | grep -Eiqw -e "$words" 2>/dev/null; [ $? -le 1 ] || fail "the words aren't a valid regular expression"
 hits=$(printf '%s\n' "$rows" | grep -oE 'transcripts/[^,"]+\.md' | xargs grep -EinwH -e "$words" 2>/dev/null | grep -E '^[^:]+:[0-9]+:\[')
+if printf '%s\n' "$hits" | grep -q '\] {'; then
+    # Lines can name their speaker, like {McEntee?}. Keep only those whose spoken words match, not just the name.
+    keep=$(printf '%s\n' "$hits" | sed 's/^[^[]*\[[0-9:]*\] //; s/^{[^}]*} //' | grep -Einw -e "$words" | cut -d: -f1)
+    hits=$({ printf '%s\n' "$keep"; echo ==; printf '%s\n' "$hits"; } | LC_ALL=C awk '$0 == "==" && !body { body = 1; next } !body { keep[$1] = 1; next } ++n in keep')
+fi
 [ -n "$hits" ] || { echo "NO MATCHES in $(printf '%s\n' "$rows" | grep -c .) videos."; exit 0; }
 
 if [ -n "$lines" ]; then

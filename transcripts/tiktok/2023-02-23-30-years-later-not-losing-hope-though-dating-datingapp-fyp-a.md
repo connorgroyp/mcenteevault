@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7203516152310435074"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] It's not living good out here little guy.
+[00:00:00] {Other?} It's not living good out here little guy.

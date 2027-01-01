@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7342958103165701422"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] So the gender pay gap is real, but gender isn't real. Got it.
+[00:00:00] {McEntee?} So the gender pay gap is real, but gender isn't real. Got it.

@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7251969728896339202"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Why is everyone acting weird towards me? No, no, we're not. Okay, chill. Come on. No, seriously. It's...
+[00:00:00] {Other?} Why is everyone acting weird towards me? No, no, we're not. Okay, chill. Come on. No, seriously. It's...

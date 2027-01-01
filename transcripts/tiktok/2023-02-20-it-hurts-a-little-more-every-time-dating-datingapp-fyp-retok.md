@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7202371526539119874"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] I'm headed straight for the floor
+[00:00:00] {Other?} I'm headed straight for the floor

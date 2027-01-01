@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7208984837804313858"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] That never got a sweat back
+[00:00:00] {Other?} That never got a sweat back

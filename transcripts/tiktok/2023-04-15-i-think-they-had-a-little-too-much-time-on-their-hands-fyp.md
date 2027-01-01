@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7222322523650739457"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] I actually did it myself. Yeah. Nice! Thank you.
+[00:00:00] {Other?} I actually did it myself. Yeah. Nice! Thank you.

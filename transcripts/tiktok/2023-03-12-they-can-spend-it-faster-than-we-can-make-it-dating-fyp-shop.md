@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7209850874179423489"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] The horses are coming, so you better run
+[00:00:00] {Other?} The horses are coming, so you better run

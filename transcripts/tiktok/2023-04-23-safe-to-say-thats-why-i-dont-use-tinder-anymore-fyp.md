@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7225341223618235650"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Dating in the 90s. I hope she's a cool girl. I hope she's a cool girl. Versus dating today. I hope she's a girl. I hope she's a girl.
+[00:00:00] {McEntee?} Dating in the 90s. I hope she's a cool girl. I hope she's a cool girl. Versus dating today. I hope she's a girl. I hope she's a girl.

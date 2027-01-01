@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7233468209997843714"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Do you know the Muffin Man? Oh, do you know the Muffin Man? Oh, do you know the Muffin Man?
+[00:00:00] {Other?} Do you know the Muffin Man? Oh, do you know the Muffin Man? Oh, do you know the Muffin Man?

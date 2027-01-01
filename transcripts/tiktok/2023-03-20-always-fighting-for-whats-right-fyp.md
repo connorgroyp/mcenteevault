@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7212742052935650561"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] I'm broke but I'm happy. I'm poor but I'm kind.
+[00:00:00] {Other?} I'm broke but I'm happy. I'm poor but I'm kind.

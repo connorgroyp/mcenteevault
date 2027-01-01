@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7229706841310301441"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Also, I don't know.
+[00:00:00] {Other?} Also, I don't know.

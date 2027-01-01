@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7413464024702012703"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Can someone track down the women Kamala Harris says are bleeding out in parking lots because Roe v. Wade was overturned? Don't hold your breath.
+[00:00:00] {McEntee?} Can someone track down the women Kamala Harris says are bleeding out in parking lots because Roe v. Wade was overturned? Don't hold your breath.

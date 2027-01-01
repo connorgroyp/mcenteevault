@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7384176500054019358"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Okay, it's been three years. Shouldn't all of us unvaccinated be dead by now?
+[00:00:00] {McEntee?} Okay, it's been three years. Shouldn't all of us unvaccinated be dead by now?

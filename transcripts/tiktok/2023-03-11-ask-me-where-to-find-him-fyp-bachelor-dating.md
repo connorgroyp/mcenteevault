@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7209364354590854401"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] режим Ihrer
+[00:00:00] {Other?} режим Ihrer

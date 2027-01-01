@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7355917738306506027"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] It's funny how New York went from trying to ban Big Gulps to people openly shitting in the street.
+[00:00:00] {McEntee?} It's funny how New York went from trying to ban Big Gulps to people openly shitting in the street.

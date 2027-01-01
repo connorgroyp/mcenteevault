@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7268050674108140818"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] POV, you married a liberal.
+[00:00:00] {McEntee?} POV, you married a liberal.

@@ -82,7 +82,7 @@ Interviews, podcasts and speeches link to the [McEntee Vault Telegram channel](h
 **Always watch the clip first.** The transcripts were made by software and have not been checked by a person.
 
 - **Words can be wrong.** Names are often misspelled, and words can be missed or repeated.
-- **Speakers aren't labeled.** A line may belong to a host, a guest, a caller or a stranger on a stream. The search tries to work out who is talking, and it can be wrong.
+- **Speaker names are mostly guesses.** Software guessed who is talking from the voice. `{McEntee?}` with a question mark is a guess, and `{McEntee}` without one was checked by a person. Guesses are least reliable on streams, in short replies and when people talk over each other.
 - **Some TikToks use someone else's audio.** The words may not be his. They're marked `tiktok-other-sound` in `index.csv`.
 - **Clips lack context.** Watch what comes before and after.
 - **It isn't complete.** If a topic doesn't come up, that doesn't mean he never spoke about it.

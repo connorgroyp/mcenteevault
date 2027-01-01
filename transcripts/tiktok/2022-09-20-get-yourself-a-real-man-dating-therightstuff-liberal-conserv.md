@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7145613521898720513"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Let it go, let it go I am one with the wind and sky Let it go
+[00:00:00] {Other?} Let it go, let it go I am one with the wind and sky Let it go

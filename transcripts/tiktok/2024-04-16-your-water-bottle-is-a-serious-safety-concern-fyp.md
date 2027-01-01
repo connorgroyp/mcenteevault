@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7358536743429197102"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] So illegals can bring drugs across our border, but I can't bring a water bottle on an airplane?
+[00:00:00] {McEntee?} So illegals can bring drugs across our border, but I can't bring a water bottle on an airplane?

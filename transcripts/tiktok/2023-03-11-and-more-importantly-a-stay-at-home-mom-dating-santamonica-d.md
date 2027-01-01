@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7209328969412349185"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Hope no one heard that, I hope no one heard that
+[00:00:00] {Other?} Hope no one heard that, I hope no one heard that

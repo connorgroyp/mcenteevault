@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7410182450711776543"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] So liberals get mad when we cut down trees because they're living, breathing things, but they have no problem aborting babies? Interesting.
+[00:00:00] {McEntee?} So liberals get mad when we cut down trees because they're living, breathing things, but they have no problem aborting babies? Interesting.

@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7224990335494049025"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] New girl at the beach.
+[00:00:00] {Other?} New girl at the beach.

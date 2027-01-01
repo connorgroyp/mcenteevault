@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7235721047692086529"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Liberal dad at prom. Over here, guys. Looking good, son. I wish he would have gone with the dress, though.
+[00:00:00] {McEntee?} Liberal dad at prom. Over here, guys. Looking good, son. I wish he would have gone with the dress, though.

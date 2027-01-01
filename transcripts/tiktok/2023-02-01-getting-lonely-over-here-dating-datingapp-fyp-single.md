@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7195279830764571906"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] January, February, March, April, May, June, July, August, September, October, November, December.
+[00:00:00] {Other?} January, February, March, April, May, June, July, August, September, October, November, December.

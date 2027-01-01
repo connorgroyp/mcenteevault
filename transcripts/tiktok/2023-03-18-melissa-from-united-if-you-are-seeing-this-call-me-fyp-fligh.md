@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7211918541967150337"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] I've been really trying, baby Trying to hold back this feeling for so long And if you feel like I feel
+[00:00:00] {Other?} I've been really trying, baby Trying to hold back this feeling for so long And if you feel like I feel

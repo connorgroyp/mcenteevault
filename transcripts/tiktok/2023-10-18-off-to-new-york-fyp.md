@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7291381631015767304"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Liberal on an airplane. I find the term cockpit to be very offensive.
+[00:00:00] {McEntee?} Liberal on an airplane. I find the term cockpit to be very offensive.

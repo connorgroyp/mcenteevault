@@ -5,8 +5,9 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7260943938687651074"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] I matched with Ashley on the right stuff. We're going to go on a first date mini golfing. We'll see how it goes.
+[00:00:00] {McEntee?} I matched with Ashley on the right stuff. We're going to go on a first date mini golfing. We'll see how it goes.
 
-[00:00:30] So now we're going. Alright, good adventure. Well, we destroyed the pizza. And we'll end with, Ashley, would you ever date a liberal? Absolutely not. You couldn't date me.
+[00:00:30] {McEntee?} So now we're going. Alright, good adventure. Well, we destroyed the pizza. And we'll end with, Ashley, would you ever date a liberal? Absolutely not. You couldn't date me.

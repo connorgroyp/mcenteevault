@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7344154680928308522"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] This is a serious question. When did our government become a retirement home for old geriatric warmongers?
+[00:00:00] {McEntee?} This is a serious question. When did our government become a retirement home for old geriatric warmongers?

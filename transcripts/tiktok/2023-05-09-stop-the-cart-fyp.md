@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7231269889707658498"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Liberal on a roller coaster Hold on! Four, three, three, four, go! Are you vaccinated?
+[00:00:00] {Other?} Liberal on a roller coaster Hold on! Four, three, three, four, go! Are you vaccinated?

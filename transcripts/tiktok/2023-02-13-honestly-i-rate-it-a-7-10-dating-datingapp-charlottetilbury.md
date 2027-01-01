@@ -5,8 +5,9 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7199751336462765313"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Okay, I heard the girls love Charlotte Tilbury, so I'm gonna post up here all day. Flirt match, anyone? That one's good. Uh, just wait for my sister.
+[00:00:00] {McEntee?} Okay, I heard the girls love Charlotte Tilbury, so I'm gonna post up here all day.
 
-[00:00:30] Thank you.
+[00:00:07] {Other?} Flirt match, anyone? That one's good. Uh, just wait for my sister. Thank you.

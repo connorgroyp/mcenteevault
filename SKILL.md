@@ -11,7 +11,8 @@ Search the transcripts next to this file and return the few clips that best answ
 
 - `index.csv`: one row per video, with `date`, `title`, `show`, `source_url`, `file`, `kind` and `telegram_url`.
 - `transcripts/*.md`: interviews and streams. `transcripts/tiktok/*.md`: TikToks.
-- Each line starts with `[HH:MM:SS]`, the time that passage begins. A line covers about 30 seconds.
+- Each line starts with `[HH:MM:SS]`, the time that passage begins. A line covers up to about 40 seconds.
+- Then it usually names who is speaking, in braces: `{McEntee?}`, `{Tucker Carlson?}`, `{Other?}`. The question mark means software guessed it from the voice. `{McEntee}` without one was checked by a person. A new line starts when the speaker changes. `{Unclear?}` means the software couldn't tell who it was. Some lines have no name.
 
 ## Flags
 
@@ -87,7 +88,7 @@ It takes the flags above exactly as the user typed them and never returns a vide
 1. Read the flags and any other limits. Turn limits given in plain words into flags. Combine the type flags as `-s -o`, not `-so`.
 2. Write 4 to 8 search terms: the topic, the plain words people say aloud for it, and related names. For housing: `'housing|mortgages?|rent|afford a home|buy a house'`. Terms match whole words in any case, so add endings you need, like `deport(ed|ing|ation)?`. Speech-to-text misspells names, so try likely spellings. Keep them inside one pair of single quotes, and write `.` for an apostrophe.
 3. Run it as above to count matches. It prints one row of `index.csv` for each video with a match, after the number of matching lines.
-4. Run it again with `--lines` before the terms to print the matching lines as `file:line number:[time] words`. It ends with a line like `SHOWN: 1 to 46 of 120 lines`. To get the rest, run it again with `--skip` and the last number shown, here `--skip 46`. If there are more than about 100, narrow the terms for every type alike; never drop an allowed type or stop at the first video to save reading.
+4. Run it again with `--lines` before the terms to print the matching lines as `file:line number:[time] {speaker} words`. Names in braces are never searched, so `mcentee` finds only people saying his name. It ends with a line like `SHOWN: 1 to 46 of 120 lines`. To get the rest, run it again with `--skip` and the last number shown, here `--skip 46`. If there are more than about 100, narrow the terms for every type alike; never drop an allowed type or stop at the first video to save reading.
 5. If little turns up, try different words once more before deciding there is nothing. `NO VIDEOS` means the flags fit no video at all: say that.
 
 With no terms, it lists the videos the flags allow.
@@ -117,7 +118,7 @@ With no topic, answer with the main topics he covers in order instead: one line 
 Read the lines around every candidate, at least two before and two after. Open the file at the line number from the search, with a small offset and limit rather than the whole file. Transcript lines are two apart, because there's a blank line between them. Keep a clip only if:
 
 - **It answers the request.** McEntee gives a view, a reason or a story. A passing mention is not a clip.
-- **McEntee is the one speaking.** Transcripts have no speaker names. Work it out from the conversation: hosts ask and introduce, he answers. Streams mix in friends, callers and strangers.
+- **McEntee is the one speaking.** Look for `{McEntee}` or `{McEntee?}` on the line. A name with a question mark is a guess, so check it against the conversation: hosts ask and introduce, he answers. Streams mix in friends, callers and strangers, and the guesses are weakest there. A short reply can be tagged with the other person's name. If the name and the conversation disagree, or there is no name, go by the conversation and mark the speaker as not confirmed.
 - **It's about the right person.** Names repeat: McEntee's cameraman on the streams is also called Vance.
 - **It stands alone.** Someone could play it from the timestamp and follow it.
 
@@ -144,8 +145,8 @@ Give up to 5 clips, best first, in this form:
 > [Watch](link)
 
 - Start at the line where his answer begins, even if the best words come a line later. End at the start of the next line after he finishes. For a TikTok, leave the times out.
-- Copy each quote character for character from one line or from lines that follow each other. Keep it under about 50 words. Mark a cut with "…". Never fix, join or paraphrase words inside quotation marks, and never change a letter's case, even the first.
-- If you aren't sure McEntee is the speaker, add "Speaker not confirmed."
+- Copy each quote character for character from one line or from lines that follow each other. Leave out the time and the name in braces, and never join two people's words into one quote. Keep it under about 50 words. Mark a cut with "…". Never fix, join or paraphrase words inside quotation marks, and never change a letter's case, even the first.
+- If the line isn't tagged as McEntee, or the conversation leaves doubt about a guess, add "Speaker not confirmed."
 - After the list, add one line: "Transcripts are automatic. Check the clip before quoting it." Then offer more, or a filter that would help, such as `-o` or `--from 2026`.
 - Before answering, check each clip's `kind` and `date` in `index.csv` against the flags, and that every `interview` link starts with `https://t.me/mcenteevault/` and ends with `?t=` and the start time.
 - If nothing answers the request, say "I didn't find a strong clip on that", and give the closest topic you did find. Never fill the list with weak matches.

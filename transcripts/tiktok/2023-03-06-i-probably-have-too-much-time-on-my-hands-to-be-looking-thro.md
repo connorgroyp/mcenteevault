@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7207509155903507714"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Oh really you think he's the one huh? Why do I keep seeing you Venmo him for half of your ice cream?
+[00:00:00] {McEntee?} Oh really you think he's the one huh? Why do I keep seeing you Venmo him for half of your ice cream?

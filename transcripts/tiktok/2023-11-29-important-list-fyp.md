@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7307023288830627080"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Things to do in Chicago. Leave.
+[00:00:00] {McEntee?} Things to do in Chicago. Leave.

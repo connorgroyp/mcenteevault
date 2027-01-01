@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7227234021871193346"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Oh my gosh, I almost forgot. Birthing Parents Day is coming up. What should we get? They, them.
+[00:00:00] {McEntee?} Oh my gosh, I almost forgot. Birthing Parents Day is coming up. What should we get? They, them.

@@ -5,6 +5,7 @@ show:
 source_url:
 method: auto | published | manual
 checked: no
+speakers: guessed | checked
 ---
 
-[00:00:00] SPEAKER: Text.
+[00:00:00] {Speaker?} Text.

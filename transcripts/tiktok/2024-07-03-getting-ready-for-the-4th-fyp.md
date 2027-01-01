@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7387546694075960607"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Ladies, if your guy takes more than one trip, he's not the one.
+[00:00:00] {McEntee?} Ladies, if your guy takes more than one trip, he's not the one.

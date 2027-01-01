@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7221982320452996354"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Hey daddy, when you gon' stop playin'? Yeah, bitch, I could be a fantasy
+[00:00:00] {Other?} Hey daddy, when you gon' stop playin'? Yeah, bitch, I could be a fantasy

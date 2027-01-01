@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7218658554880806146"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Liberal at the airport. Come on, there's no line. There's literally no work. For security? No, no, for COVID testing.
+[00:00:00] {McEntee?} Liberal at the airport. Come on, there's no line. There's literally no work. For security? No, no, for COVID testing.

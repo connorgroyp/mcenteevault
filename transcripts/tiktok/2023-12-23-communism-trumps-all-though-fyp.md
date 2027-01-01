@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7315852951006776584"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Interesting. Would you rather live in North Korea or South Korea?
+[00:00:00] {McEntee?} Interesting. Would you rather live in North Korea or South Korea?

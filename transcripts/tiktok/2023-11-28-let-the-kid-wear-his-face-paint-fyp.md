@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7306511832544546056"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] A little kid pretending he's an Indian at a Chiefs game? Totally wrong. Grown men pretending to be women every day? Totally fine.
+[00:00:00] {McEntee?} A little kid pretending he's an Indian at a Chiefs game? Totally wrong. Grown men pretending to be women every day? Totally fine.

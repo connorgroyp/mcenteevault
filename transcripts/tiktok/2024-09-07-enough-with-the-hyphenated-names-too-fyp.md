@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7412068053019544862"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Liberal love is crazy. She won't take your last name, but she'll take half your shit in the divorce.
+[00:00:00] {McEntee?} Liberal love is crazy. She won't take your last name, but she'll take half your shit in the divorce.

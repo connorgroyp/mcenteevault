@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7423128965797170462"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Ladies, if he doesn't hold the door open for you, it's time to close the door on that relationship.
+[00:00:00] {McEntee?} Ladies, if he doesn't hold the door open for you, it's time to close the door on that relationship.

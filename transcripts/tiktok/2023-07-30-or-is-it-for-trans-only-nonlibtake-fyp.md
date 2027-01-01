@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7261622764740627714"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Honey, honey, Trans Airlines. We're only flying that from now on.
+[00:00:00] {McEntee?} Honey, honey, Trans Airlines. We're only flying that from now on.

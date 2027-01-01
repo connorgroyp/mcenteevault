@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7234898829974260993"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] These teenagers cannot be smoking marijuana, they cannot be drinking alcohol. Their brains are not fully developed yet. What about hormone therapy? Harmless.
+[00:00:00] {McEntee?} These teenagers cannot be smoking marijuana, they cannot be drinking alcohol. Their brains are not fully developed yet. What about hormone therapy? Harmless.

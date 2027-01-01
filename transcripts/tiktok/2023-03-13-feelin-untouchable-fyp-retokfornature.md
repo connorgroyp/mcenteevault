@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7210104606813195522"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Untouchable Untouchable
+[00:00:00] {Other?} Untouchable Untouchable

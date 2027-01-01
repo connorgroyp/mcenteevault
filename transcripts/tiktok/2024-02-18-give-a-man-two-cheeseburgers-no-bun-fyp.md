@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7337052076863737130"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Give a man a fish, you feed him for a day, but deport a man and you never have to feed him again.
+[00:00:00] {McEntee?} Give a man a fish, you feed him for a day, but deport a man and you never have to feed him again.

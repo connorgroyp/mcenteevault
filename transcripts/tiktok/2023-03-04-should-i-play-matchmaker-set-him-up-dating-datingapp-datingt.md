@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7206784325877075201"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] You will be popular. You're gonna be popular.
+[00:00:00] {Other?} You will be popular. You're gonna be popular.

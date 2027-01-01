@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7213065367487319297"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Oh, oh, oh All I wanted was you
+[00:00:00] {Other?} Oh, oh, oh All I wanted was you

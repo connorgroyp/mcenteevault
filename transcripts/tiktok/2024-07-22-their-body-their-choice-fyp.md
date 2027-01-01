@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7394504310752578847"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Just a quick reminder, a body inside your body is not your body.
+[00:00:00] {McEntee?} Just a quick reminder, a body inside your body is not your body.

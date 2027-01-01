@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7202300277515373825"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Happy President's Day to everyone except he's terrible.
+[00:00:00] {Other?} Happy President's Day to everyone except he's terrible.

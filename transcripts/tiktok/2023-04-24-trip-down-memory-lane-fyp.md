@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7225735526249188609"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Breaking news, hospitals are being overrun, and there's a shortage of beds.
+[00:00:00] {Other?} Breaking news, hospitals are being overrun, and there's a shortage of beds.

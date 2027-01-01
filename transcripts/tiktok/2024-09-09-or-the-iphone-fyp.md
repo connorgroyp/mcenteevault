@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7412765201151446302"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Maybe instead of banning guns for teenagers, we should ban social media.
+[00:00:00] {McEntee?} Maybe instead of banning guns for teenagers, we should ban social media.

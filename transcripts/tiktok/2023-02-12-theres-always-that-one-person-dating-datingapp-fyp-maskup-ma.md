@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7199445319665421569"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Spot the liberal at the SuperPole party.
+[00:00:00] {Other?} Spot the liberal at the SuperPole party.

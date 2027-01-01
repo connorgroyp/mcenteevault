@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7209790490785434882"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] I put the new forges on the G, I trap into the letterboxd
+[00:00:00] {Other?} I put the new forges on the G, I trap into the letterboxd

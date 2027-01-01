@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7210966587430489345"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Liberal man's opening line. So are you a Moderna or a Pfizer kind of girl?
+[00:00:00] {McEntee?} Liberal man's opening line. So are you a Moderna or a Pfizer kind of girl?

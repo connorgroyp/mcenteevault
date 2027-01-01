@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7348460641704791339"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] I was bored by the Chapman a billion Now fuck that bitch in the tree Now fuck that bitch in the feeling
+[00:00:00] {Other?} I was bored by the Chapman a billion Now fuck that bitch in the tree Now fuck that bitch in the feeling

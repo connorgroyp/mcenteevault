@@ -5,6 +5,7 @@ show: "John McEntee (TikTok)"
 source_url: "https://www.tiktok.com/@johnmcentee/video/7204986928893005058"
 method: auto
 checked: no
+speakers: guessed
 ---
 
-[00:00:00] Cause if you like it then you should've put a ring on it Cause if you like it then you should've put a ring on it
+[00:00:00] {Other?} Cause if you like it then you should've put a ring on it Cause if you like it then you should've put a ring on it
