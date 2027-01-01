@@ -1,0 +1,10 @@
+---
+title: "Vegetables: Grow > Elect #fyp"
+date: 2024-01-17
+show: "John McEntee (TikTok)"
+source_url: "https://www.tiktok.com/@johnmcentee/video/7325209663882988818"
+method: auto
+checked: no
+---
+
+[00:00:00] Just a quick tip, learn how to grow vegetables instead of electing them.
